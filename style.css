@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Caveat", serif;
+    background-color: #B2C9AD;
+    color:#4B5945;
+    
+}
+
+/*homepage*/
+.homepage{
+    background-image: url('img/bannar.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.homepage-content{
+    text-align: center;
+    color: #4B5945;
+    
+}
+.homepage-content h2{
+    font-size: 100px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    background-color: #91AC8F;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+}
+
+nav li{
+    display: inline;
+    margin-right: 20px;
+
+}
+nav a{
+    font-size: 30px;
+    font-weight: 400;
+    text-decoration: none;
+    color: rgb(209, 199, 186);
+    align-items: center;
+    font-family: "Caveat", serif;
+}
+
+nav a:hover{
+    font-weight: bold;
+
+}
+
+/*image / gallery*/
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3,3fr);
+    gap: 20px;
+}
+
+.gallery img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #4B5945;
+    transition: transform 0.3s ease;
+}
+
+.gallery-section{
+    padding: 50px;
+    text-align: center;
+}
+.gallery-section h2{
+    text-align: center;
+    margin: 20px;
+}
+.gallery img.hover{
+    transform: scale(0.05);
+}
+.footer{
+    background-color: blueviolet;
+    text-align: center;
+    padding: 20px;
+    color: lightcoral;
+    margin-top: 30px;
+}
+
+.clock{
+    font-size: 250px;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.clock:hover {
+    font-weight: bold;
+    color: #66785F;
+    font-size: 235px;
+}
+
+    
+
+h1{
+    font-size: 50px;
+    font-family: "Patrick Hand", serif;
+}
+
+
+.contact-field {
+    width: 100%; 
+    padding: 12px; 
+    border: #66785F;
+    box-sizing: border-box; 
+    margin-top: 1px; 
+    margin-bottom: 15px; 
+    margin: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+button{
+    background: #91AC8F;
+    color: #ffffff;
+    border: none;
+    padding: 15px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 2%;
+}
+
+
+
+
+.pricelist {
+    display: grid;
+    grid-template-columns: repeat(3,3fr);
+    padding: 20px;
+     
+}
+
+.product {
+    background: #6fa56f;
+    border: px solid #dddddd;
+    border-radius: 5px;
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+    width: 95%; 
+    
+}
+
+.product img {
+    max-width: 100%;
+    height: 90%;
+    border-radius: 5px;
+}
+
+.myBtn {
+    display: none; 
+    position: fixed; 
+    bottom: 20px; 
+    right: 30px; 
+    z-index: 99; 
+    border: none; 
+    outline: none; 
+    background-color: red; 
+    color: white; 
+    cursor: pointer; 
+    padding: 15px; 
+    border-radius: 10px; 
+    font-size: 18px;
+  }
+  
+.myBtn:hover {
+    background-color: #555; /* Add a dark-grey background on hover */
+  }
